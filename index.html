@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Traffic Detective: Road Alerts</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Traffic and hazard alerts for the drive you already know. An Android app from MattMatt Apps, coming soon.">
+<link rel="canonical" href="https://mattmattapps.com/">
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="hero">
+<svg viewBox="0 0 1200 460" preserveAspectRatio="none" aria-hidden="true">
+<path fill="#7cc0c4" d="M0 130Q180 40 380 110T760 90T1200 120V460H0z"/>
+<path fill="#e9b04a" d="M0 170Q300 120 600 160T1200 150V460H0z"/>
+<path fill="#d99a34" d="M0 260Q300 200 560 162H640Q900 210 1200 250V460H0z"/>
+<path fill="#4b3a57" d="M588 160H612L960 460H240z"/>
+<path fill="#fff6e2" d="M598 175h4l2 22h-8zM595 215h10l4 38h-18zM589 280h22l8 66h-38zM578 380h44l12 80h-68z"/>
+</svg>
+<div class="in"><nav><a class="brand" href="index.html">Traffic Detective: Road Alerts</a><div><a href="#just-drive">Just Drive</a><a href="#trips">Trips</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></div></nav>
+<div class="split"><div>
+<h1><span>No destination.</span> <span>No navigation.</span> <span>Just Drive.</span></h1>
+<p class="lead">Traffic and hazard alerts for the drive you already know.</p>
+<p class="soon">Coming soon for Android</p></div>
+<figure class="demo"><div class="phone"><video id="demo" controls autoplay loop muted playsinline preload="auto" poster="demo-poster.jpg" width="720" height="1740" aria-label="Silent demo of the app: planning a trip, then Just Drive alerts for road work, a traffic jam and a closed road"><source src="demo.mp4" type="video/mp4"></video></div>
+<figcaption>Simulated drives, sped up. Silent.</figcaption></figure>
+</div></div></header>
+<main>
+<section class="in" id="just-drive"><h2>Tap Just Drive and go</h2>
+<p>You know the way to work. You don’t need directions, only a warning when something is wrong on the road.</p>
+<div class="grid">
+<div><h3>Nothing to type</h3>Start driving without entering a destination.</div>
+<div><h3>Knows your road</h3>The app names the road you are on and checks its traffic.</div>
+<div><h3>Speaks up</h3>Alerts can be read aloud, so you can keep your eyes ahead.</div>
+</div>
+<div class="haz"><h3>Spoken alerts for what’s ahead</h3>
+<ul><li>Crashes</li><li>Road closures</li><li>Lane closures</li><li>Traffic jams</li><li>Broken down vehicles</li></ul>
+<p>Construction alerts are available too, in the app’s options.</p>
+<p>Alerts depend on available traffic data, and not every hazard is reported.</p>
+<p><strong>Always follow road signs and drive with care.</strong></p></div></section>
+<section class="trip" id="trips"><div class="in"><h2>Plan, Pick, Depart</h2>
+<div class="grid">
+<div><h3>Plan</h3>Search for a place and set your start and destination.</div>
+<div><h3>Pick</h3>If alternate routes are available, they are displayed and you can pick the one you want.</div>
+<div><h3>Depart</h3>Head out, and save the route for next time.</div>
+</div></div></section>
+<section class="priv"><div class="in"><h2>No account. No ads.</h2>
+<div class="grid">
+<div><h3>Not sent to us</h3>Your location goes to HERE, our map and traffic provider, and to your phone’s own address lookup. We don’t receive it.</div>
+<div><h3>Off when closed</h3>The app uses location while it is open or its notification is showing, and not when it is fully closed.</div>
+</div></div></section>
+<section class="in" id="support"><h2>Questions?</h2><p>Email <a href="mailto:support@mattmattapps.com">support@mattmattapps.com</a>.</p></section>
+</main>
+<footer><div class="in"><span>Traffic Detective: Road Alerts, by MattMatt Apps</span><a href="privacy.html">Privacy</a></div></footer>
+<script>
+// People who ask their device for less motion get a paused video.
+{const v=document.getElementById('demo');if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.autoplay=false;v.pause()}}
+</script>
+</body></html>
