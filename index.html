@@ -3,8 +3,9 @@
 <title>Traffic Detective: Road Alerts</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Traffic and hazard alerts for the drive you already know. An Android app from MattMatt Apps, coming soon.">
+<script>if(location.protocol==='http:'&&location.hostname==='mattmattapps.com')location.replace('https:'+location.href.slice(5))</script>
 <link rel="canonical" href="https://mattmattapps.com/">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css?v=2"></head><body>
 <header class="hero">
 <svg viewBox="0 0 1200 460" preserveAspectRatio="none" aria-hidden="true">
 <path fill="#7cc0c4" d="M0 130Q180 40 380 110T760 90T1200 120V460H0z"/>
@@ -19,7 +20,8 @@
 <p class="lead">Traffic and hazard alerts for the drive you already know.</p>
 <p class="soon">Coming soon for Android</p></div>
 <figure class="demo"><div class="phone"><video id="demo" controls autoplay loop muted playsinline preload="auto" poster="demo-poster.jpg" width="720" height="1740" aria-label="Silent demo of the app: planning a trip, then Just Drive alerts for road work, a traffic jam and a closed road"><source src="demo.mp4" type="video/mp4"></video></div>
-<figcaption>Simulated drives, sped up. Silent.</figcaption></figure>
+<figcaption>Simulated drives, sped up. Silent.</figcaption>
+<button id="toggle" type="button">Pause video</button></figure>
 </div></div></header>
 <main>
 <section class="in" id="just-drive"><h2>Tap Just Drive and go</h2>
@@ -49,7 +51,17 @@
 </main>
 <footer><div class="in"><span>Traffic Detective: Road Alerts, by MattMatt Apps</span><a href="privacy.html">Privacy</a></div></footer>
 <script>
-// People who ask their device for less motion get a paused video.
-{const v=document.getElementById('demo');if(matchMedia('(prefers-reduced-motion: reduce)').matches){v.autoplay=false;v.pause()}}
+{
+// Browsers may refuse autoplay until the first tap, click or key press, so try again then.
+const v=document.getElementById('demo'),b=document.getElementById('toggle');
+let stopped=false;
+const start=()=>{if(!stopped&&v.paused)v.play().catch(()=>{})};
+const label=()=>{b.textContent=v.paused?'Play video':'Pause video'};
+v.muted=true;
+b.addEventListener('click',e=>{e.stopPropagation();if(v.paused){stopped=false;start()}else{stopped=true;v.pause()}});
+v.addEventListener('play',label);v.addEventListener('pause',label);
+for(const t of ['pointerdown','keydown'])addEventListener(t,e=>{if(!e.target.closest?.('.demo'))start()},{once:true});
+start();label();
+}
 </script>
 </body></html>
