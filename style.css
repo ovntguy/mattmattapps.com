@@ -1,6 +1,7 @@
+@font-face{font-family:Overpass;src:url(overpass.woff2) format("woff2");font-weight:100 900;font-display:swap}
 :root{color-scheme:light;--ink:#2a1e33;--sky:#a9dde3;--gold:#ffc53d;--plum:#3a2947;--paper:#fff}
 *{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 "Avenir Next",Avenir,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 Overpass,"Avenir Next",Avenir,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;overflow-x:clip}
 html{scroll-behavior:smooth}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 a{color:inherit}a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .in{max-width:1120px;margin:auto;padding-inline:max(5vw,16px)}
@@ -34,3 +35,37 @@ footer{border-top:1px solid #2a1e3333;padding-block:24px}footer .in{display:flex
 .quick h2{font-size:clamp(24px,2.6vw,28px);margin-bottom:8px}
 .quick ul{margin:0 0 12px;padding-left:20px}.quick li{margin-bottom:8px}
 nav a:last-child{margin-right:0}
+
+/* Design review changes */
+h1,h2,h3{text-wrap:balance}p,li,dd{text-wrap:pretty}
+h1{font-size:clamp(42px,6vw,72px);font-weight:800;line-height:.98;letter-spacing:-.025em}
+h2{font-weight:800}
+.lead{font-size:clamp(20px,2.2vw,26px)}
+.soon{background:none;color:inherit;padding:0;border-radius:0;font-size:clamp(19px,1.8vw,22px)}
+.demo{width:min(280px,74vw)}
+.big{font-size:clamp(19px,1.7vw,22px);line-height:1.45}
+.jd{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:40px 64px;align-items:center}
+dl{margin:28px 0}dl div{border-top:1px solid #2a1e3333;padding-block:14px}
+dt{font-weight:800;font-size:20px}dd{margin:0}
+.cards{margin:0;background:#000;border-radius:28px;padding:20px;display:grid;gap:14px}
+.cards img{display:block;width:100%;height:auto}
+.cards figcaption{background:none;color:#fff;margin:0;padding:0;text-align:center}
+.haz{margin-top:clamp(40px,5vw,64px)}
+.haz ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin:16px 0 22px}
+.haz li{font-weight:800;font-size:clamp(18px,2vw,24px);padding:20px 18px}
+.quick .in{align-items:start}.quick img{display:block;width:100%;max-width:440px;height:auto;border-radius:14px;margin:14px 0}
+.road{list-style:none;margin:36px 0 0;padding:58px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;position:relative}
+.road::before{content:"";position:absolute;top:0;height:34px;left:-50vw;right:-50vw;background:linear-gradient(90deg,#fff6e2 60%,transparent 0) 0 50%/46px 4px repeat-x,var(--plum)}
+.road li{position:relative}
+.road li::before{content:"";position:absolute;top:-54px;left:0;width:26px;height:26px;box-sizing:border-box;border:7px solid #fff6e2;background:var(--ink);border-radius:50%}
+.trip{overflow:hidden}
+#support{padding-block:clamp(36px,5vw,60px)}#support a{display:inline-block;padding-block:10px}
+footer a{padding-block:10px;margin-block:-10px}
+.plain+main h1{font-size:clamp(36px,5vw,56px)}
+@media(max-width:800px){.jd{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){nav a{margin-right:14px;font-size:16px}nav .brand{font-size:19px;margin-right:0}nav .wide{display:none}
+.haz ul{grid-template-columns:repeat(2,minmax(0,1fr))}.haz li{padding:16px 14px}
+.cards{padding:14px;border-radius:22px}
+.road{grid-template-columns:minmax(0,1fr);padding:0 0 0 58px;margin-top:44px}
+.road::before{top:-20px;bottom:-200px;height:auto;left:0;right:auto;width:34px;background:linear-gradient(#fff6e2 60%,transparent 0) 50% 0/4px 46px repeat-y,var(--plum)}
+.road li::before{top:2px;left:-54px}}

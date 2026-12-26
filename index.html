@@ -18,7 +18,8 @@
 <link rel="icon" href="favicon.png" sizes="48x48" type="image/png">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css?v=4"></head><body>
+<link rel="preload" href="overpass.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=5"></head><body>
 <header class="hero">
 <svg viewBox="0 0 1200 460" preserveAspectRatio="none" aria-hidden="true">
 <path fill="#7cc0c4" d="M0 130Q180 40 380 110T760 90T1200 120V460H0z"/>
@@ -27,47 +28,51 @@
 <path fill="#4b3a57" d="M588 160H612L960 460H240z"/>
 <path fill="#fff6e2" d="M598 175h4l2 22h-8zM595 215h10l4 38h-18zM589 280h22l8 66h-38zM578 380h44l12 80h-68z"/>
 </svg>
-<div class="in"><nav><a class="brand" href="index.html">Traffic Detective: Road Alerts</a><div><a href="#just-drive">Just Drive</a><a href="#quick-routes">Quick Routes</a><a href="#trips">Trips</a><a href="#support">Support</a><a href="privacy.html">Privacy</a></div></nav>
+<div class="in"><nav aria-label="Main"><a class="brand" href="index.html">Traffic Detective: Road Alerts</a><div><a href="#just-drive">Just Drive</a><a href="#quick-routes">Quick Routes</a><a href="#trips">Trips</a><a href="#support">Support</a><a class="wide" href="privacy.html">Privacy</a></div></nav>
 <div class="split"><div>
 <h1><span>No destination.</span> <span>No navigation.</span> <span>Just Drive.</span></h1>
 <p class="lead">Traffic and hazard alerts for the drive you already know.</p>
 <p class="soon">Coming soon for Android</p></div>
-<figure class="demo"><div class="phone"><video id="demo" controls autoplay loop muted playsinline preload="auto" poster="demo-poster.jpg" width="720" height="1740" aria-label="Silent demo of the app: planning a trip, then Just Drive alerts for road work, a traffic jam and a closed road"><source src="demo.mp4" type="video/mp4"></video></div>
+<figure class="demo"><div class="phone"><video id="demo" controls autoplay loop muted playsinline preload="auto" poster="demo-poster.jpg" width="720" height="1740" aria-label="Silent demo of the app: Just Drive alerts for a closed road, a traffic jam and road work, then planning a trip"><source src="demo.mp4" type="video/mp4"></video></div>
 <figcaption>Simulated drives, sped up. Silent.</figcaption>
 <button id="toggle" type="button">Pause video</button></figure>
 </div></div></header>
 <main>
-<section class="in" id="just-drive"><h2>Tap Just Drive and go</h2>
-<p>You know the way to work. You don’t need directions, only a warning when something is wrong on the road.</p>
-<p><strong>Just Drive uses our own proprietary engine.</strong></p>
-<div class="grid">
-<div><h3>Nothing to type</h3>Start driving without entering a destination.</div>
-<div><h3>Knows your road</h3>The app names the road you are on and checks its traffic.</div>
-<div><h3>Speaks up</h3>Alerts can be read aloud, so you can keep your eyes ahead.</div>
-</div>
-<div class="haz"><h3>Spoken alerts for what’s ahead</h3>
+<section id="just-drive"><div class="in jd"><div>
+<h2>Tap Just Drive and go</h2>
+<p class="big">You know the way to work. You don’t need directions, only a warning when something is wrong on the road.</p>
+<dl>
+<div><dt>Nothing to type</dt><dd>Start driving without entering a destination.</dd></div>
+<div><dt>Knows your road</dt><dd>The app names the road you are on and checks its traffic.</dd></div>
+<div><dt>Speaks up</dt><dd>Alerts can be read aloud, so you can keep your eyes ahead.</dd></div>
+</dl>
+<p><strong>Just Drive uses our own proprietary engine.</strong></p></div>
+<figure class="cards"><img src="alert-closed.jpg" width="684" height="462" alt="App alert: Road Closed Ahead, 1.8 miles, until January 21, US-20">
+<img src="alert-jam.jpg" width="684" height="474" alt="App alert: Traffic Jam Ahead, 0.8 miles, until 6:40 PM, I-75">
+<figcaption>Alerts from the app, on simulated drives</figcaption></figure></div>
+<div class="in haz"><h3>Spoken alerts for what’s ahead</h3>
 <ul><li>Crashes</li><li>Road closures</li><li>Lane closures</li><li>Traffic jams</li></ul>
-<p>Construction alerts are available too, in the app’s options.</p>
+<div class="notes"><p>Construction alerts are available too, in the app’s options.</p>
 <p>Alerts depend on available traffic data, and not every hazard is reported. Features may change before release.</p>
-<p><strong>Always follow road signs and drive with care.</strong></p></div></section>
+<p><strong>Always follow road signs and drive with care.</strong></p></div></div></section>
 <section class="quick" id="quick-routes"><div class="in"><div>
 <h2>Quick Routes</h2>
 <p><strong>Your everyday drives, one tap away.</strong></p>
-<p>Two big buttons for the drives you make most. Tap one and Traffic Detective plans your route, shows today’s traffic delay and starts watching the road ahead. Save a route once and link it to a button.</p>
-<p>Not just for commuting: rename the buttons to suit your life, like “School Run” or “To the Lake”.</p></div>
+<img src="buttons.jpg" width="692" height="172" alt="The app’s two Quick Routes buttons: Home to Work and Work to Home" loading="lazy">
+<p>Tap one and Traffic Detective plans your route, shows today’s traffic delay and starts watching the road ahead. Save a route once and link it to a button.</p></div>
 <div><p>Tap a button and choose:</p>
 <ul><li><strong>Depart Fastest:</strong> takes the route that’s normally fastest and starts your alerts.</li>
 <li><strong>Show Routes:</strong> compare your options and their traffic delays first.</li></ul>
-<p>Always want the same one? Set the button to skip the question.</p>
+<p>Rename the buttons to suit your life, like “School Run” or “To the Lake”.</p>
 <p>On drives with lots of turns or short roads, a planned route can give you more accurate alerts.</p></div>
 </div></section>
 <section class="trip" id="trips"><div class="in"><h2>Plan, Pick, Depart</h2>
 <p>Going somewhere new? Plan the trip before you leave.</p>
-<div class="grid">
-<div><h3>Plan</h3>Search for a place and set your start and destination.</div>
-<div><h3>Pick</h3>If alternate routes are available, they are displayed and you can pick the one you want.</div>
-<div><h3>Depart</h3>Head out, and save the route for next time.</div>
-</div></div></section>
+<ol class="road">
+<li><h3>Plan</h3>Search for a place and set your start and destination.</li>
+<li><h3>Pick</h3>If alternate routes are available, they are displayed and you can pick the one you want.</li>
+<li><h3>Depart</h3>Head out, and save the route for next time.</li>
+</ol></div></section>
 <section class="priv"><div class="in"><h2>No account. No ads.</h2>
 <div class="grid">
 <div><h3>Not sent to us</h3>When you use the app, your location goes to HERE, our map and traffic provider, and to your phone’s own address lookup. We don’t receive it.</div>
