@@ -69,3 +69,15 @@ footer a{padding-block:10px;margin-block:-10px}
 .road{grid-template-columns:minmax(0,1fr);padding:0 0 0 58px;margin-top:44px}
 .road::before{top:-20px;bottom:-200px;height:auto;left:0;right:auto;width:34px;background:linear-gradient(#fff6e2 60%,transparent 0) 50% 0/4px 46px repeat-y,var(--plum)}
 .road li::before{top:2px;left:-54px}}
+
+/* Waiting list */
+.btn,.notify button{display:inline-block;background:var(--plum);color:#fff;font-family:inherit;font-size:17px;line-height:1.3;font-weight:700;border:0;border-radius:8px;padding:13px 20px;min-height:48px;text-decoration:none;cursor:pointer}
+.btn{display:block;width:fit-content;margin-top:10px}.btn:hover,.notify button:hover{background:var(--ink)}
+.notify{background:var(--sky)}.notify .in{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px 64px;align-items:center}
+.notify label{display:block;font-weight:700;margin-bottom:6px}.field{display:flex;flex-wrap:wrap;gap:10px}
+[hidden]{display:none!important}
+.notify input{flex:1 1 200px;font:inherit;color:var(--ink);background:#fff;border:2px solid var(--plum);border-radius:8px;padding:10px 14px;min-height:48px}
+.notify input:focus-visible,.notify button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.notify button:disabled{opacity:.6;cursor:default}
+#signup-msg{margin:10px 0 0;font-weight:700}#signup-msg:empty{display:none}#signup-msg.bad{color:#8c1420}
+.fine{font-size:15px;margin:12px 0 0}main h2[id="waiting-list"]{font-size:28px;margin-top:32px}
