@@ -81,3 +81,6 @@ footer a{padding-block:10px;margin-block:-10px}
 .notify button:disabled{opacity:.6;cursor:default}
 #signup-msg{margin:10px 0 0;font-weight:700}#signup-msg:empty{display:none}#signup-msg.bad{color:#8c1420}
 .fine{font-size:15px;margin:12px 0 0}main h2[id="waiting-list"]{font-size:28px;margin-top:32px}
+
+/* Alert distances and data note */
+.data{font-size:15px;margin:2px 0 14px}.dist{margin:28px 0 22px}.dist p{font-size:clamp(18px,1.6vw,20px);line-height:1.45;margin:0}
