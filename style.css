@@ -17,7 +17,7 @@ h1{font-size:clamp(38px,5.6vw,66px);line-height:1.04;letter-spacing:-.02em;margi
 .soon{display:inline-block;background:var(--plum);color:#fff;font-weight:700;padding:9px 16px;border-radius:8px;margin-top:8px!important}
 .demo{justify-self:center;margin:0 0 28px;width:min(300px,78vw);text-align:center}
 .phone{background:#1d1424;border-radius:38px;padding:11px}
-.phone video{display:block;width:100%;height:auto;aspect-ratio:720/1740;border-radius:28px;background:#000}
+.phone video{display:block;width:100%;height:auto;aspect-ratio:720/1800;border-radius:28px;background:#000}
 figcaption{display:inline-block;margin-top:12px;background:var(--paper);padding:6px 12px;border-radius:8px;font-size:14px}
 h2{font-size:clamp(30px,4.4vw,46px);line-height:1.08;letter-spacing:-.01em;margin:0 0 14px}h3{margin:0 0 4px;font-size:20px}
 section{padding-block:clamp(44px,7vw,84px)}section p{max-width:60ch;margin:0 0 12px}
